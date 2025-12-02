@@ -41,7 +41,7 @@ Network: 192.160.0.0/13
   HostMin 12.0.0.1
   HostMax 12.255.255.254
 
-![рис 1](../srcimages/рис 2.png)  
+![рис 1](../src/images/рис 2.png)  
 
 Рис. 2 Вывод команды ipcalc
 
